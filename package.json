@@ -1,0 +1,17 @@
+
+{
+  "name": "ddragga-investment-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "D’Dragga Investment Service website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
